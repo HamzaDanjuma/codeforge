@@ -158,10 +158,17 @@ a {
   height: 100%;
 }
 .output-text{
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-height: 80px;
+  overflow-y: auto;
   color: #38bdf8;
   margin-top: 4px;
 }
-
+.log-line.error{
+  color:#f87171;
+}
 .dot {
   display: inline-block;
   height: 10px;
